@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update alpine:latest Docker digest to 6944791
+      hash: 6a90607af7ae53a5d91fe72f95f5fdb0a10fdba7
+      body: |
+        Update alpine
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.91
+  title: ""
+  date: 2026-12-04T10:25:09.672Z
+- commits:
     - subject: Update alpine:latest Docker digest to 00bf191
       hash: 4bc416d61de48ed558fa315f4a6daf0620a235da
       body: |
